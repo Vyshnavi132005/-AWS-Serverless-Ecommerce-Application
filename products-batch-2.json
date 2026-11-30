@@ -1,0 +1,29 @@
+
+{
+  "shopeasy-products": [
+    {"PutRequest":{"Item":{"productId":{"S":"P027"},"name":{"S":"USB Flash Drive 64GB"},"description":{"S":"Portable USB storage drive"},"price":{"N":"499"},"category":{"S":"Electronics"},"stock":{"N":"35"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P028"},"name":{"S":"Power Bank 20000mAh"},"description":{"S":"Portable high capacity power bank"},"price":{"N":"1699"},"category":{"S":"Electronics"},"stock":{"N":"18"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P029"},"name":{"S":"HD Webcam"},"description":{"S":"Full HD webcam for video calls"},"price":{"N":"2199"},"category":{"S":"Electronics"},"stock":{"N":"10"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P030"},"name":{"S":"Laptop Backpack"},"description":{"S":"Padded laptop backpack"},"price":{"N":"1399"},"category":{"S":"Electronics"},"stock":{"N":"20"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P031"},"name":{"S":"Vitamin C Face Serum"},"description":{"S":"Daily facial skincare serum"},"price":{"N":"499"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"40"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P032"},"name":{"S":"Moisturizing Face Cream"},"description":{"S":"Daily moisturizing face cream"},"price":{"N":"349"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"35"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P033"},"name":{"S":"Gentle Face Cleanser"},"description":{"S":"Gentle everyday face cleanser"},"price":{"N":"299"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"30"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P034"},"name":{"S":"SPF 50 Sunscreen"},"description":{"S":"Broad spectrum sun protection"},"price":{"N":"599"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"28"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P035"},"name":{"S":"Aloe Vera Gel"},"description":{"S":"Soothing multipurpose aloe vera gel"},"price":{"N":"199"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"45"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P036"},"name":{"S":"Rose Water Toner"},"description":{"S":"Refreshing facial toner"},"price":{"N":"249"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"32"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P037"},"name":{"S":"Hyaluronic Acid Serum"},"description":{"S":"Hydrating facial serum"},"price":{"N":"549"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"24"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P038"},"name":{"S":"Moisturizing Lip Balm"},"description":{"S":"Everyday moisturizing lip balm"},"price":{"N":"149"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"50"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P039"},"name":{"S":"Gentle Shampoo"},"description":{"S":"Gentle cleansing shampoo"},"price":{"N":"399"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"26"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P040"},"name":{"S":"Nourishing Body Lotion"},"description":{"S":"Daily nourishing body lotion"},"price":{"N":"449"},"category":{"S":"Beauty & Skincare"},"stock":{"N":"22"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P041"},"name":{"S":"Kitchen Storage Containers"},"description":{"S":"Reusable kitchen storage container set"},"price":{"N":"599"},"category":{"S":"Home & Living"},"stock":{"N":"22"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P042"},"name":{"S":"Decorative Table Lamp"},"description":{"S":"Modern decorative table lamp"},"price":{"N":"799"},"category":{"S":"Home & Living"},"stock":{"N":"12"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P043"},"name":{"S":"Cotton Bedsheet Set"},"description":{"S":"Soft cotton bedsheet set"},"price":{"N":"999"},"category":{"S":"Home & Living"},"stock":{"N":"16"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P044"},"name":{"S":"Stainless Steel Water Bottle"},"description":{"S":"Reusable insulated water bottle"},"price":{"N":"499"},"category":{"S":"Home & Living"},"stock":{"N":"30"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P045"},"name":{"S":"Nonstick Frying Pan"},"description":{"S":"Everyday nonstick frying pan"},"price":{"N":"899"},"category":{"S":"Home & Living"},"stock":{"N":"14"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P046"},"name":{"S":"Cushion Cover Set"},"description":{"S":"Decorative cushion cover set"},"price":{"N":"399"},"category":{"S":"Home & Living"},"stock":{"N":"25"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P047"},"name":{"S":"Modern Wall Clock"},"description":{"S":"Decorative home wall clock"},"price":{"N":"699"},"category":{"S":"Home & Living"},"stock":{"N":"18"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P048"},"name":{"S":"Laundry Basket"},"description":{"S":"Lightweight laundry basket"},"price":{"N":"549"},"category":{"S":"Home & Living"},"stock":{"N":"20"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P049"},"name":{"S":"LED Night Light"},"description":{"S":"Energy efficient bedside night light"},"price":{"N":"299"},"category":{"S":"Home & Living"},"stock":{"N":"27"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P050"},"name":{"S":"Bathroom Organizer"},"description":{"S":"Bathroom storage organizer"},"price":{"N":"449"},"category":{"S":"Home & Living"},"stock":{"N":"19"}}}}
+  ]
+}

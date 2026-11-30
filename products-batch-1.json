@@ -1,0 +1,30 @@
+
+{
+  "shopeasy-products": [
+    {"PutRequest":{"Item":{"productId":{"S":"P002"},"name":{"S":"Women's Floral Dress"},"description":{"S":"Floral casual dress"},"price":{"N":"899"},"category":{"S":"Fashion"},"stock":{"N":"20"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P003"},"name":{"S":"Men's Cotton Shirt"},"description":{"S":"Cotton casual shirt"},"price":{"N":"699"},"category":{"S":"Fashion"},"stock":{"N":"30"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P004"},"name":{"S":"Women's Denim Jeans"},"description":{"S":"Blue denim jeans"},"price":{"N":"1199"},"category":{"S":"Fashion"},"stock":{"N":"18"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P005"},"name":{"S":"Men's Sports T-Shirt"},"description":{"S":"Quick dry sports T-shirt"},"price":{"N":"499"},"category":{"S":"Fashion"},"stock":{"N":"25"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P006"},"name":{"S":"Women's Kurti"},"description":{"S":"Printed cotton kurti"},"price":{"N":"799"},"category":{"S":"Fashion"},"stock":{"N":"22"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P007"},"name":{"S":"Men's Formal Trousers"},"description":{"S":"Slim fit formal trousers"},"price":{"N":"999"},"category":{"S":"Fashion"},"stock":{"N":"16"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P008"},"name":{"S":"Women's Sneakers"},"description":{"S":"Casual everyday sneakers"},"price":{"N":"1499"},"category":{"S":"Fashion"},"stock":{"N":"14"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P009"},"name":{"S":"Men's Hoodie"},"description":{"S":"Warm fleece hoodie"},"price":{"N":"1299"},"category":{"S":"Fashion"},"stock":{"N":"12"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P010"},"name":{"S":"Women's Handbag"},"description":{"S":"Everyday shoulder handbag"},"price":{"N":"1099"},"category":{"S":"Fashion"},"stock":{"N":"15"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P011"},"name":{"S":"Sunglasses"},"description":{"S":"UV protection sunglasses"},"price":{"N":"599"},"category":{"S":"Fashion"},"stock":{"N":"28"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P012"},"name":{"S":"Samsung Galaxy Smartphone"},"description":{"S":"Android smartphone"},"price":{"N":"15999"},"category":{"S":"Mobiles"},"stock":{"N":"15"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P013"},"name":{"S":"Redmi Note Smartphone"},"description":{"S":"Large display smartphone"},"price":{"N":"12999"},"category":{"S":"Mobiles"},"stock":{"N":"18"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P014"},"name":{"S":"OnePlus Nord Smartphone"},"description":{"S":"Fast performance smartphone"},"price":{"N":"24999"},"category":{"S":"Mobiles"},"stock":{"N":"10"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P015"},"name":{"S":"Realme C Series Smartphone"},"description":{"S":"Budget smartphone"},"price":{"N":"8999"},"category":{"S":"Mobiles"},"stock":{"N":"20"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P016"},"name":{"S":"Motorola Edge Smartphone"},"description":{"S":"Smartphone with vivid display"},"price":{"N":"18999"},"category":{"S":"Mobiles"},"stock":{"N":"12"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P017"},"name":{"S":"iPhone Protective Case"},"description":{"S":"Shock resistant phone case"},"price":{"N":"499"},"category":{"S":"Mobiles"},"stock":{"N":"40"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P018"},"name":{"S":"Tempered Glass Screen Guard"},"description":{"S":"Scratch resistant screen guard"},"price":{"N":"199"},"category":{"S":"Mobiles"},"stock":{"N":"50"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P019"},"name":{"S":"Fast Charging Adapter"},"description":{"S":"USB fast charger"},"price":{"N":"799"},"category":{"S":"Mobiles"},"stock":{"N":"30"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P020"},"name":{"S":"USB C Charging Cable"},"description":{"S":"Durable charging cable"},"price":{"N":"299"},"category":{"S":"Mobiles"},"stock":{"N":"35"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P021"},"name":{"S":"Mobile Phone Stand"},"description":{"S":"Adjustable phone holder"},"price":{"N":"249"},"category":{"S":"Mobiles"},"stock":{"N":"25"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P022"},"name":{"S":"Wireless Earbuds"},"description":{"S":"Bluetooth wireless earbuds"},"price":{"N":"1299"},"category":{"S":"Electronics"},"stock":{"N":"25"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P023"},"name":{"S":"Smart Watch"},"description":{"S":"Fitness tracking smart watch"},"price":{"N":"1999"},"category":{"S":"Electronics"},"stock":{"N":"18"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P024"},"name":{"S":"Bluetooth Speaker"},"description":{"S":"Portable Bluetooth speaker"},"price":{"N":"1799"},"category":{"S":"Electronics"},"stock":{"N":"16"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P025"},"name":{"S":"Wireless Mouse"},"description":{"S":"Ergonomic wireless mouse"},"price":{"N":"599"},"category":{"S":"Electronics"},"stock":{"N":"30"}}}},
+    {"PutRequest":{"Item":{"productId":{"S":"P026"},"name":{"S":"Mechanical Keyboard"},"description":{"S":"Compact mechanical keyboard"},"price":{"N":"2499"},"category":{"S":"Electronics"},"stock":{"N":"12"}}}}
+  ]
+}

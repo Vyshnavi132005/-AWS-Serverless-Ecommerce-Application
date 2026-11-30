@@ -1,0 +1,113 @@
+
+{
+  "shopeasy-products": [
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P002"},
+          "name": {"S": "Women's Floral Dress"},
+          "description": {"S": "Beautiful floral casual dress"},
+          "price": {"N": "899"},
+          "category": {"S": "Fashion"},
+          "stock": {"N": "20"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P003"},
+          "name": {"S": "Men's Casual Shirt"},
+          "description": {"S": "Comfortable cotton casual shirt"},
+          "price": {"N": "699"},
+          "category": {"S": "Fashion"},
+          "stock": {"N": "30"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P004"},
+          "name": {"S": "Samsung Galaxy Smartphone"},
+          "description": {"S": "Modern smartphone with quality camera"},
+          "price": {"N": "15999"},
+          "category": {"S": "Mobiles"},
+          "stock": {"N": "15"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P005"},
+          "name": {"S": "Wireless Earbuds"},
+          "description": {"S": "Compact wireless Bluetooth earbuds"},
+          "price": {"N": "1299"},
+          "category": {"S": "Electronics"},
+          "stock": {"N": "25"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P006"},
+          "name": {"S": "Smart Watch"},
+          "description": {"S": "Smart watch with fitness tracking"},
+          "price": {"N": "1999"},
+          "category": {"S": "Electronics"},
+          "stock": {"N": "18"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P007"},
+          "name": {"S": "Vitamin C Face Serum"},
+          "description": {"S": "Daily skincare face serum"},
+          "price": {"N": "499"},
+          "category": {"S": "Beauty & Skincare"},
+          "stock": {"N": "40"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P008"},
+          "name": {"S": "Moisturizing Face Cream"},
+          "description": {"S": "Daily moisturizing skincare cream"},
+          "price": {"N": "349"},
+          "category": {"S": "Beauty & Skincare"},
+          "stock": {"N": "35"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P009"},
+          "name": {"S": "Kitchen Storage Containers"},
+          "description": {"S": "Reusable kitchen storage container set"},
+          "price": {"N": "599"},
+          "category": {"S": "Home & Living"},
+          "stock": {"N": "22"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "productId": {"S": "P010"},
+          "name": {"S": "Decorative Table Lamp"},
+          "description": {"S": "Modern decorative lamp for your home"},
+          "price": {"N": "799"},
+          "category": {"S": "Home & Living"},
+          "stock": {"N": "12"}
+        }
+      }
+    }
+  ]
+}

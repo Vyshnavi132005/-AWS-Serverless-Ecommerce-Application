@@ -1,0 +1,20 @@
+{
+  "productId": {
+    "S": "P001"
+  },
+  "name": {
+    "S": "Wireless Headphones"
+  },
+  "description": {
+    "S": "Bluetooth wireless headphones"
+  },
+  "price": {
+    "N": "1499"
+  },
+  "category": {
+    "S": "Electronics"
+  },
+  "stock": {
+    "N": "25"
+  }
+}

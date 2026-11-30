@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEasy | Fashion, Beauty & Electronics</title>
+
+    <meta name="description" content="Discover fashion, beauty, mobiles, electronics and lifestyle products at ShopEasy.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- TOP OFFER BAR -->
+    <div class="offer-bar">
+        ✨ Welcome to ShopEasy | Special Offers on Your Favourite Products!
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+
+            <h1 class="logo">
+                Shop<span>Easy</span>
+            </h1>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products" onclick="filterCategory('All')">Trending</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="product-search"
+                        placeholder="Search products..."
+                        aria-label="Search products"
+                    >
+                    <span>🔍</span>
+                </div>
+
+                <div class="cart" onclick="viewCart()">
+                    🛒 <span id="cart-count" class="cart-count">0</span>
+                </div>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    YOUR EVERYDAY SHOPPING DESTINATION
+                </span>
+
+                <h2>
+                    Discover Your Style.
+                    Shop Your World.
+                </h2>
+
+                <p>
+                    From fashion and beauty to mobiles and electronics,
+                    find everything you love in one place.
+                </p>
+
+                <a href="#categories" class="shop-btn">
+                    Explore Collections →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SHOP BY CATEGORY -->
+        <section id="categories" class="categories-section">
+
+            <div class="section-heading">
+                <h2>Shop by Category</h2>
+                <p>Everything you love, all in one place.</p>
+            </div>
+
+            <div class="category-container">
+
+                <!-- FASHION -->
+                <div class="category-card"
+                     onclick="filterCategory('Fashion')">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500"
+                        alt="Fashion collection"
+                    >
+
+                    <h3>Fashion</h3>
+
+                </div>
+
+
+                <!-- MOBILES -->
+                <div class="category-card"
+                     onclick="filterCategory('Mobiles')">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500"
+                        alt="Smartphone collection"
+                    >
+
+                    <h3>Mobiles</h3>
+
+                </div>
+
+
+                <!-- BEAUTY -->
+                <div class="category-card"
+                     onclick="filterCategory('Beauty & Skincare')">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500"
+                        alt="Beauty and skincare products"
+                    >
+
+                    <h3>Beauty & Skincare</h3>
+
+                </div>
+
+
+                <!-- ELECTRONICS -->
+                <div class="category-card"
+                     onclick="filterCategory('Electronics')">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=500"
+                        alt="Electronics"
+                    >
+
+                    <h3>Electronics</h3>
+
+                </div>
+
+
+                <!-- HOME AND LIVING -->
+                <div class="category-card"
+                     onclick="filterCategory('Home & Living')">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=500"
+                        alt="Home and living"
+                    >
+
+                    <h3>Home & Living</h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PRODUCTS -->
+        <section id="products" class="products-section">
+
+            <div class="section-heading">
+
+                <h2 id="products-heading">Trending Products</h2>
+
+                <p id="products-description">
+                    Discover popular picks selected for you.
+                </p>
+
+                <button
+                    type="button"
+                    onclick="filterCategory('All')"
+                    class="show-all-btn"
+                >
+                    Show All Products
+                </button>
+
+            </div>
+
+
+            <div class="product-container">
+
+                <!-- PRODUCT 1 -->
+                <div class="product-card"
+                     data-name="Wireless Headphones"
+                     data-category="Electronics">
+
+                    <img
+                        src="images/headphones.jpg"
+                        alt="Wireless Headphones"
+                    >
+
+                    <h3>Wireless Headphones</h3>
+
+                    <p>₹1,499</p>
+
+                    <button onclick="addToCart('Wireless Headphones', 1499)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 2 -->
+                <div class="product-card"
+                     data-name="Smart Watch"
+                     data-category="Electronics">
+
+                    <img
+                        src="images/watch.jpg"
+                        alt="Smart Watch"
+                    >
+
+                    <h3>Smart Watch</h3>
+
+                    <p>₹2,499</p>
+
+                    <button onclick="addToCart('Smart Watch', 2499)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+
+                <!-- PRODUCT 3 -->
+                <div class="product-card"
+                     data-name="Running Shoes"
+                     data-category="Fashion">
+
+                    <img
+                        src="images/shoes.jpg"
+                        alt="Running Shoes"
+                    >
+
+                    <h3>Running Shoes</h3>
+
+                    <p>₹1,999</p>
+
+                    <button onclick="addToCart('Running Shoes', 1999)">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SPECIAL OFFERS -->
+        <section class="offer-section">
+
+            <h2>Something Special for You!</h2>
+
+            <p>
+                Explore your favourite collections and discover
+                amazing shopping deals.
+            </p>
+
+            <br>
+
+            <a href="#products"
+               class="shop-btn"
+               onclick="filterCategory('All')">
+                Shop Now
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="about-section">
+
+            <h2>Welcome to ShopEasy</h2>
+
+            <p>
+                ShopEasy brings fashion, beauty, electronics and
+                lifestyle products together in one convenient
+                shopping destination.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2 class="logo">
+            Shop<span>Easy</span>
+        </h2>
+
+        <p>
+            Your favourite products, just a click away.
+        </p>
+
+        <br>
+
+        <p>
+            &copy; 2026 ShopEasy. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
